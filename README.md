@@ -35,7 +35,7 @@ The robot chassis was designed and assembled using cardboard pieces. The structu
 
 ### Cardboard Chassis Design
 
-![Cardboard Chassis Pieces](Images/chassis.jpg)
+![Cardboard Chassis Pieces](Images/chassis.png)
 
 ## Technologies Used
 
