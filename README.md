@@ -37,6 +37,14 @@ The robot chassis was designed and assembled using cardboard pieces. The structu
 
 ![Cardboard Chassis Pieces](Images/chassis.png)
 
+## Circuit Diagram
+
+The following diagram shows the connections
+between Arduino Uno, MPU6050, L298N motor driver,
+motors and power supply.
+
+![Circuit Diagram](Images/circuit_diagram.png)
+
 ## Technologies Used
 
 - Arduino IDE
